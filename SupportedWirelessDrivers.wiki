@@ -1,4 +1,4 @@
-#summary Wireless drivers tested and supported by Reaver
+= Wireless drivers tested and supported by Reaver =
 
 == Supported ==
 

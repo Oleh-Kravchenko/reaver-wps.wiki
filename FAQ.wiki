@@ -1,4 +1,4 @@
-#summary Frequently Asked Questions
+= Frequently Asked Questions =
 
 == Is there a GUI for Reaver? ==
 

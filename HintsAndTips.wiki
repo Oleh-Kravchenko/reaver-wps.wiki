@@ -1,4 +1,4 @@
-#summary Hints and tips on using Reaver
+= Hints and tips on using Reaver =
 
 == Reaver Pro Hardware ==
 
